@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+boto3
+pandas
+scikit-learn
+python-dotenv
+azure-identity
+azure-mgmt-compute
+psycopg2-binary
+sqlalchemy
